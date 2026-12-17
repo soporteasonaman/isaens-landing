@@ -23,34 +23,9 @@
 
   <link rel="stylesheet" href="theme.css">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['Inter', 'sans-serif'] },
-          colors: {
-            teal: {
-              50:  '#f0fafa',
-              100: '#d8f2f0',
-              200: '#b4e5e1',
-              300: '#87d0ca',
-              400: '#77beb8',
-              500: '#5aa8a1',
-              600: '#44908a',
-            },
-            navy: '#1a3a5c',
-            ink:  '#1a202c',
-            soft: '#f7f9fc',   /* gris muy claro — fondo secciones alternas */
-          },
-        }
-      }
-    }
-  </script>
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="consent.css">
 
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -143,10 +118,6 @@
     .btn-ghost-dark:hover,
     .btn-ghost-dark:focus-visible { border-color: #ffffff; background: rgba(255,255,255,.12); }
 
-    /* Cookie accept: hover CSS en vez de onmouseover (keyboard-accessible) */
-    #cookie-accept { background-color: #066b66; }
-    #cookie-accept:hover,
-    #cookie-accept:focus-visible { background-color: #1a3a5c; }
 
     /* ══ CARDS ══ */
     .card {
@@ -174,7 +145,7 @@
   </style>
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-2362351946277071">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2362351946277071" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="tailwind.css">
 </head>
 
 <body class="antialiased">
@@ -645,6 +616,7 @@
             <li><a href="aviso-legal.html" class="text-white/90 hover:text-white transition-colors">Aviso Legal y Condiciones de Uso</a></li>
             <li><a href="privacidad.html" class="text-white/90 hover:text-white transition-colors">Política de Privacidad</a></li>
             <li><a href="cookies.html" class="text-white/90 hover:text-white transition-colors">Política de Cookies</a></li>
+            <li><button type="button" data-consent-open class="isa-consent-link text-white/90 hover:text-white transition-colors">Configurar cookies</button></li>
             <li><a href="accesibilidad.html" class="text-white/90 hover:text-white transition-colors">Política de Accesibilidad</a></li>
           </ul>
         </div>
@@ -768,40 +740,7 @@
     });
   /*]]>*/</script>
 
-  <!-- Capa informativa de cookies (solo cookies técnicas - LSSI art. 22.2) -->
-  <div id="cookie-notice" role="region" aria-label="Aviso de cookies"
-       class="hidden fixed bottom-4 left-4 right-4 md:left-auto md:right-6 md:bottom-6 md:max-w-md z-50
-              bg-white border border-slate-200 rounded-xl shadow-2xl p-5">
-    <p class="text-sm text-slate-700 leading-relaxed">
-      Este sitio utiliza únicamente <strong>cookies técnicas</strong> necesarias para su correcto funcionamiento.
-      No se emplean cookies de análisis ni publicidad.
-      <a href="cookies.html" class="underline font-medium" style="color:#1a3a5c;">Más información</a>.
-    </p>
-    <div class="mt-4 flex justify-end">
-      <button id="cookie-accept" type="button"
-              class="px-4 py-2 rounded-lg text-white text-sm font-semibold transition-colors"
-              style="min-height:44px;">
-        Entendido
-      </button>
-    </div>
-  </div>
-  <script>/*<![CDATA[*/
-    (function () {
-      try {
-        var KEY = 'isaens_cookie_notice_v1';
-        var notice = document.getElementById('cookie-notice');
-        var accept = document.getElementById('cookie-accept');
-        if (!notice || !accept) return;
-        if (localStorage.getItem(KEY) !== '1') {
-          notice.classList.remove('hidden');
-        }
-        accept.addEventListener('click', function () {
-          try { localStorage.setItem(KEY, '1'); } catch (e) {}
-          notice.classList.add('hidden');
-        });
-      } catch (e) { /* storage no disponible: no bloquear la página */ }
-    })();
-  /*]]>*/</script>
+  <script src="consent.js" defer="defer"></script>
 
   <script src="theme-toggle.js" defer="defer"></script>
 

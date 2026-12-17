@@ -19,24 +19,10 @@
 
   <link rel="stylesheet" href="theme.css" />
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="consent.css">
 
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['Inter', 'sans-serif'] },
-          colors: {
-            teal: { 50:'#f0fafa', 100:'#d8f2f0', 200:'#b4e5e1', 400:'#77beb8', 500:'#5aa8a1', 600:'#44908a' },
-            navy: '#1a3a5c',
-          }
-        }
-      }
-    }
-  </script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -98,7 +84,7 @@
   </style>
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-2362351946277071">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2362351946277071" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="tailwind.css">
 </head>
 
 <body class="antialiased">
@@ -278,6 +264,7 @@
             <li><a href="aviso-legal.html" class="text-white/90 hover:text-white transition-colors">Aviso Legal y Condiciones de Uso</a></li>
             <li><a href="privacidad.html" class="text-white/90 hover:text-white transition-colors">Política de Privacidad</a></li>
             <li><a href="cookies.html" class="text-white/90 hover:text-white transition-colors">Política de Cookies</a></li>
+            <li><button type="button" data-consent-open class="isa-consent-link text-white/90 hover:text-white transition-colors">Configurar cookies</button></li>
             <li><a href="accesibilidad.html" class="text-white/90 hover:text-white transition-colors">Política de Accesibilidad</a></li>
           </ul>
         </div>
@@ -369,6 +356,7 @@
     });
   /*]]>*/</script>
 
+  <script src="consent.js" defer="defer"></script>
   <script src="theme-toggle.js" defer="defer"></script>
 
 </body>

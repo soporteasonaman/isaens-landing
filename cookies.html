@@ -19,24 +19,10 @@
 
   <link rel="stylesheet" href="theme.css">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="consent.css">
 
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['Inter', 'sans-serif'] },
-          colors: {
-            teal: { 50:'#f0fafa', 100:'#d8f2f0', 200:'#b4e5e1', 400:'#77beb8', 500:'#5aa8a1', 600:'#44908a' },
-            navy: '#1a3a5c',
-          }
-        }
-      }
-    }
-  </script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -109,7 +95,7 @@
   </style>
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-2362351946277071">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2362351946277071" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="tailwind.css">
 </head>
 
 <body class="antialiased">
@@ -166,7 +152,7 @@
     <div class="max-w-4xl mx-auto px-6 lg:px-10 py-14">
       <p class="text-xs font-bold uppercase tracking-widest mb-3" style="color:#066b66;">Legal</p>
       <h1 class="text-3xl sm:text-4xl font-extrabold text-navy mb-3">Política de Cookies</h1>
-      <p class="text-gray-700 text-sm">Última actualización: <strong class="text-gray-900">7 de abril de 2026</strong></p>
+      <p class="text-gray-700 text-sm">Última actualización: <strong class="text-gray-900">17 de diciembre de 2026</strong></p>
     </div>
   </div>
 
@@ -190,13 +176,40 @@
       <p>Para que tengas toda la información de forma clara, hemos dividido esta política en dos grandes bloques, ya que el uso de cookies es radicalmente diferente en nuestra web principal y en nuestro servicio de validación.</p>
 
       <div class="highlight-box">
-        <p>¡Buenas noticias! Tanto nuestra web como nuestro servicio de validación de firmas electrónicas (V.O.L.) ha sido diseñado bajo el principio de <strong>privacidad por defecto y minimización de datos</strong>. Esto significa que <strong>NO utilizamos cookies de seguimiento, publicidad, análisis ni de ningún otro tipo que no sea estrictamente necesario</strong> para que el servicio funcione.</p>
+        <p>Nuestro sitio web y el V.O.L. han sido diseñados bajo el principio de <strong>privacidad por defecto y minimización de datos</strong>. Solo usamos almacenamiento <strong>estrictamente necesario</strong>, que no requiere tu permiso. Las <strong>cookies de publicidad de Google (AdSense)</strong> únicamente se activan si las aceptas y están <strong>desactivadas por defecto</strong>.</p>
       </div>
 
       <h3>A) Nuestro Sitio Web Principal (www.isaens.com)</h3>
-      <p>En INTERNATIONAL SECURITY AND EMERGENCY NOTICE SERVICE, S.L. (en adelante, "ISAENS") No utilizamos cookies ni tecnologías similares en nuestro sitio web que almacenan y recuperan información cuando navegas.</p>
+      <p>El sitio web principal <strong>no instala cookies</strong>. Utiliza únicamente almacenamiento local del navegador (localStorage) para dos fines, ambos exentos de consentimiento:</p>
+      <div class="overflow-x-auto">
+        <table class="cookie-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Proveedor</th>
+              <th>Finalidad</th>
+              <th>Duración</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>isaens-theme</strong></td>
+              <td>Propia (localStorage)</td>
+              <td>Recordar tu preferencia de modo claro u oscuro.</td>
+              <td>Hasta que borres los datos del sitio</td>
+            </tr>
+            <tr>
+              <td><strong>isaens_consent_v1</strong></td>
+              <td>Propia (localStorage)</td>
+              <td>Guardar tu elección sobre cookies (fecha y si aceptas o no la publicidad).</td>
+              <td>12 meses; después te volveremos a preguntar</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Para evitar enviar tu dirección IP a terceros, la tipografía y los estilos de la web se sirven desde nuestro propio servidor: <strong>no cargamos recursos de terceros</strong> (como Google Fonts o redes de distribución de contenido) sin tu consentimiento.</p>
 
-      <h3>B) Nuestro Servicio "Validador On Line (vol.isanes.com)"</h3>
+      <h3>B) Nuestro Servicio "Validador On Line (vol.isaens.com)"</h3>
       <p>Nuestro servicio de validación de firmas electrónicas (V.O.L.) <strong>NO utiliza cookies de seguimiento, publicidad, análisis ni de ningún otro tipo que no sea estrictamente necesario</strong> para que el servicio funcione.</p>
       <p><strong>Cookies que SÍ utilizamos en el V.O.L. (y por qué no necesitas aceptarlas):</strong></p>
       <p>En el V.O.L. solo empleamos las siguientes cookies técnicas, que son esenciales para prestarte el servicio que solicitas:</p>
@@ -228,14 +241,14 @@
         </table>
       </div>
 
-      <p><strong>Base Legal:</strong> Según el <strong>artículo 22.2 de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI-CE)</strong>, las cookies técnicas o estrictamente necesarias para la prestación de un servicio que has solicitado expresamente están <strong>exceptuadas del deber de obtener el consentimiento</strong>. Como en el V.O.L. solo usamos este tipo de cookies, no necesitamos pedirte permiso para instalarlas.</p>
+      <p><strong>Base Legal:</strong> Según el <strong>artículo 22.2 de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI-CE)</strong>, las cookies técnicas o estrictamente necesarias para la prestación de un servicio que has solicitado expresamente están <strong>exceptuadas del deber de obtener el consentimiento</strong>. Por eso no necesitamos pedirte permiso para instalarlas.</p>
 
       <p><strong>Cookies que NO utilizamos en el V.O.L.:</strong></p>
       <ul>
         <li><strong>Cookies de análisis:</strong> No usamos Google Analytics ni ninguna otra herramienta similar.</li>
-        <li><strong>Cookies de publicidad:</strong> No mostramos publicidad ni instalamos cookies con fines comerciales.</li>
+        <li><strong>Cookies de publicidad sin tu consentimiento:</strong> Las cookies de publicidad de Google AdSense solo se instalan si las aceptas expresamente (ver apartado 4).</li>
         <li><strong>Cookies de redes sociales:</strong> No integramos funcionalidades de redes sociales que instalen cookies.</li>
-        <li><strong>Cookies de personalización:</strong> No guardamos tus preferencias de usuario mediante cookies.</li>
+        <li><strong>Cookies de personalización:</strong> No guardamos tus preferencias de usuario mediante cookies (solo localStorage, ver apartado A).</li>
       </ul>
     </div>
 
@@ -250,8 +263,20 @@
     </div>
 
     <div class="policy-section">
-      <h2>4. ¿Cómo puedes gestionar tus cookies?</h2>
-      <p>Aunque en el V.O.L. no necesites hacerlo, siempre tienes el control sobre las cookies. Puedes gestionar tu consentimiento (para la web principal) o bloquear y eliminar las cookies instaladas en tu equipo a través de la configuración de tu navegador.</p>
+      <h2>4. Cookies de publicidad (Google AdSense)</h2>
+      <p>Algunos servicios de ISAENS pueden mostrar anuncios mediante <strong>Google AdSense</strong>. Esta tecnología utiliza cookies y almacenamiento propios de Google para mostrar y medir anuncios.</p>
+      <ul>
+        <li><strong>Consentimiento previo:</strong> estas cookies <strong>solo se instalan si pulsas "Aceptar todas"</strong> o las activas en "Configurar". Si las rechazas o no respondes, no se carga ningún recurso de Google Ads.</li>
+        <li><strong>Proveedor:</strong> Google Ireland Limited / Google LLC. Sus datos pueden tratarse fuera del Espacio Económico Europeo, con las garantías que Google indica en su documentación.</li>
+        <li><strong>Más información:</strong> <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener" aria-label="Cómo usa Google las cookies (abre en nueva pestaña)">cómo usa Google las cookies</a> y <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" aria-label="Política de privacidad de Google (abre en nueva pestaña)">política de privacidad de Google</a>.</li>
+      </ul>
+      <p>Puedes retirar tu consentimiento en cualquier momento con la misma facilidad con la que lo diste (ver apartado siguiente).</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>5. ¿Cómo puedes gestionar tus cookies?</h2>
+      <p>Siempre tienes el control. Puedes <strong>cambiar o retirar tu consentimiento</strong> en cualquier momento pulsando <button type="button" data-consent-open class="isa-consent-link">Configurar cookies</button> (también disponible en el pie de todas las páginas). Si lo retiras, la página se recargará para dejar de cargar los recursos de publicidad.</p>
+      <p>Además, puedes bloquear y eliminar las cookies instaladas en tu equipo a través de la configuración de tu navegador.</p>
       <p>Ten en cuenta que si desactivas las cookies técnicas, es posible que algunas funcionalidades, especialmente del V.O.L., no funcionen correctamente.</p>
       <p>Te facilitamos los enlaces a las instrucciones de los navegadores más populares:</p>
       <ul>
@@ -263,17 +288,17 @@
     </div>
 
     <div class="policy-section">
-      <h2>5. Actualizaciones de esta Política</h2>
+      <h2>6. Actualizaciones de esta Política</h2>
       <p>Nos reservamos el derecho a modificar esta Política de Cookies. Si en el futuro decidiéramos utilizar otro tipo de cookies (por ejemplo, de análisis en nuestra web principal), actualizaremos este texto y habilitaremos los mecanismos de consentimiento correspondientes. Te recomendamos revisar esta página periódicamente.</p>
     </div>
 
     <div class="policy-section">
-      <h2>6. Más información sobre Protección de Datos</h2>
+      <h2>7. Más información sobre Protección de Datos</h2>
       <p>Para obtener información detallada sobre cómo tratamos tus datos personales (aunque en el V.O.L. sea de forma mínima y temporal), puedes consultar nuestra <a href="privacidad.html">Política de Privacidad</a>.</p>
     </div>
 
     <div class="policy-section">
-      <h2>7. Contacto</h2>
+      <h2>8. Contacto</h2>
       <p>Si tienes cualquier duda sobre esta Política de Cookies, puedes contactar con nuestro Delegado de Protección de Datos (DPD) en el correo electrónico: <a href="mailto:dpo@isaens.com">dpo@isaens.com</a>.</p>
     </div>
 
@@ -308,6 +333,7 @@
             <li><a href="aviso-legal.html" class="text-white/90 hover:text-white transition-colors">Aviso Legal y Condiciones de Uso</a></li>
             <li><a href="privacidad.html" class="text-white/90 hover:text-white transition-colors">Política de Privacidad</a></li>
             <li><a href="cookies.html" class="text-white/90 hover:text-white transition-colors">Política de Cookies</a></li>
+            <li><button type="button" data-consent-open class="isa-consent-link text-white/90 hover:text-white transition-colors">Configurar cookies</button></li>
             <li><a href="accesibilidad.html" class="text-white/90 hover:text-white transition-colors">Política de Accesibilidad</a></li>
           </ul>
         </div>
@@ -399,6 +425,7 @@
     });
   /*]]>*/</script>
 
+  <script src="consent.js" defer="defer"></script>
   <script src="theme-toggle.js" defer="defer"></script>
 
 </body>
